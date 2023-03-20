@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Registration</title>
+		<!-- external css linked here -->
+		<link rel="stylesheet" type="text/css" href="../assets/css/style.css"/>
+		<!-- cdn css for font awesome icon -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<style>
+			.form-control {
+				height: 50px;
+				width: 400px;
+				box-shadow: none;
+				color: #969fa4;
+				margin: 15px 0 15px 0;
+				padding-left: 15px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="register">
+            <!-- registration form for user details and password -->
+
+			<h1>REGISTRATION</h1>
+			<form action="../controller/register-authenticate.php" method="post">
+
+				<div class="form-group">
+					<!-- <label for="firstname">First Name</label> -->
+					<input type="text" class="form-control" id="firstname" name="firstname" placeholder="First Name">
+				</div>
+                
+				<div class="form-group">
+					<!-- <label for="lastname">Last Name</label> -->
+					<input type="text" class="form-control" id="lastname" name="lastname" placeholder="Last Name" >
+				</div>
+
+				<div class="form-group">
+					<!-- <label for="email">Email Address</label> -->
+					<input type="email" class="form-control" id="email" name="email" placeholder="Email Address" >
+				</div>
+
+				<div class="form-group">
+					<!-- <label for="password">Password</label> -->
+					<input type="password" class="form-control" id="password" name="password" placeholder="Password" >
+				</div>
+
+				<div class="form-group">
+					<!-- <label for="conformpassword">Conform Password</label> -->
+					<input type="password" class="form-control" id="conformpassword" name="conformpassword" placeholder="Conform Password" >
+				</div>
+
+				<p>
+					<input type="checkbox" name="checkbox"> 
+					I accept the <a href="#">Terms of Use</a> &amp; 
+					<a href="#">Privacy Policy</a>
+				</p>                
+				<input type="submit" value="Submit">
+			</form>
+			
+		</div>
+		<div class="register-out";
+		flex-wrap: wrap; justify-content: center;">
+			<p>
+				Already have an account? <a href="../index.php">Sign in Here</a>
+			</p>
+			<!-- <p>
+			<button onsubmit ="#" btn-primary name="gmaillogin"> Login with Gmail</a>
+			</p> -->
+		</div>
+	</body>
+</html>
