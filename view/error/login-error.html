@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Login Error!!!</title>
+		<!-- external css linked here -->
+		<link rel="stylesheet" href="../../assets/css/style.css" type="text/css"/>
+		<!-- cdn css for font awesome icon -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<style>
+			.register{
+				width:450px;
+				font-family: -apple-system, BlinkMacSystemFont, 'segoe UI', roboto, oxygen, ubuntu, cantarell, 'fira sans', 'droid sans', 'Helvetica Neue', Arial, sans-serif;
+				font-size:16px;
+				-webkit-font-smoothing:antialiased;
+				-moz-osx-font-smoothing:grayscale;
+			}
+			.form-control {
+				/* border:1px solid red; */
+				height: 50px;
+				width: 380px;
+				box-shadow: none;
+				color: #969fa4;
+				margin: 15px 5px 15px 5px;
+				padding: 0px 5px 5px 0px;
+			
+        	}
+			label .form-control{
+				margin-top:5px 0px 5px 0px;
+			}
+			.register form input[type="text"],
+			.register form input[type="password"]{
+				width: 380px;
+				padding: 10px ;
+    			font-size:14px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="register">	
+			<h1>LOGIN</h1>
+			<div class="register-out" style="color:red;">
+				<p>
+				Invalid Username or Password. Please Try again!
+				</p>
+			</div>
+			<form action="../../controller/login-authenticate.php" method="post">
+				
+				<div class="form-control">
+					<label for="username" class="form-control">
+						Username
+					</label>
+					<input type="text" name="username" required> 
+					<p></p>
+				</div>
+				
+				<div class="form-control">
+					<label for="password" class="form-control">
+						Password
+					</label>
+					<input type="password" name="password" required>
+				</div>
+				<!--if multiple login attempts mistake 
+					<div class="form-control">
+					<p style="text-align:right">
+						<a href="#view/reset.html" target="_blank" id="resetpassword">
+							Forgot Password?
+						</a> 
+					</p>
+				</div> -->
+				<input type="submit" value="Submit">
+
+			</form>
+		<!-- div class login ends here -->
+		</div>
+		
+	</body>
+</html>
+
+			<!-- <label for="username" >
+					<i class="fa fa-user"></i> 
+				</label> -->
+				<!-- <div class="form-control">
+					<p style="text-align:left">
+						Username:  
+					</p>
+				</div> -->
