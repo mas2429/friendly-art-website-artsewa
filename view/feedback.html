@@ -42,7 +42,7 @@
             <!-- registration form for user details and password -->
 
 			<h1>FEEDBACK</h1>
-			<form action="../controller/feedback-authenticate.php" method="post">
+			<form action="<?php echo htmlspecialchars($_SERVER['PHP_SELF'])?>" method="post">
 
 				<div class="form-group">
 					<!-- <label for="firstname">First Name</label> -->
