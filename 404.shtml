@@ -1,0 +1,26 @@
+
+	
+
+			<div class="container">
+			<div class="row">
+
+			<div class="col-md">
+				<h2 class="mt-5 mb-3 text-center"><hr>Page not Found<hr></h2>
+				<p>Sorry, you've made and invalid request.</p>
+				<span fa fa-error
+				 class="alert alert-primar">
+					
+					<p class="mt-5 mb-3">Go back to 
+						<a href="../" class="alert-link">
+							Home Page
+						</a> and try again. 	
+					</p><hr>
+
+				</span>
+			
+			</div>
+
+			</div>
+			<!-- div class register-out ends here-->
+			</div>
+	
