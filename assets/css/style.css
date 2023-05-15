@@ -4,15 +4,93 @@
     font-size:16px;
     -webkit-font-smoothing:antialiased;
     -moz-osx-font-smoothing:grayscale;
+    min-height: 75rem;
+    padding-top: 4.5rem;
+    padding-bottom: 20px;
 }
 body{
     background-color:#fff;
+    
 }
 
+/* style for navigation */
+.nav{     
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.navtop {
+	width: 100%;
+	border: 0;
+    color:white;
+}
+.navtop div {
+	display: flex;
+	margin: 0 auto;
+	height: 100%;
+}
+.navtop div h1, .navtop div a {
+	display: inline-flex;
+	align-items: center;
+}
+.navtop div h1 {
+	flex: 1;
+	font-size: 24px;
+	padding: 0;
+	margin: 0;
+	color: #eaebed;
+	font-weight: normal;
+}
+.navtop div a {
+	padding: 0 20px;
+	text-decoration: none;
+	color: #c1c4c8;
+	font-weight: bold;
+}
+.navtop div a i {
+	padding: 2px 8px 0 0;
+}
+.navtop div a:hover {
+	color: #eaebed;
+}
+
+
+
 /* style for registration-login page */
+
+
+            .login{
+				width:450px;
+				font-family: -apple-system, BlinkMacSystemFont, 'segoe UI', roboto, oxygen, ubuntu, cantarell, 'fira sans', 'droid sans', 'Helvetica Neue', Arial, sans-serif;
+				font-size:16px;
+				-webkit-font-smoothing:antialiased;
+				-moz-osx-font-smoothing:grayscale;
+			}
+			.form-control {
+				/* border:1px solid red; */
+				height: 50px;
+				width: 380px;
+				box-shadow: none;
+				color: #969fa4;
+				margin: 15px 5px 15px 5px;
+				padding: 0px 5px 5px 0px;
+			
+        	}
+			    label .form-control{
+				margin:5px 0px 5px 0px;
+			}
+			.register form input[type="text"],
+			.register form input[type="password"]{
+				width: 380px;
+				padding: 10px ;
+    			font-size:14px;
+			}
+
+
 .register{
     width: 500px;
-    background-color: 1 px solid #ffffff;
+    border: 1 px solid red;
     box-shadow: 0 0 9px 0 rgba(0,0,0,0.3);
     margin:40px auto;
     font-family: -apple-system, BlinkMacSystemFont, 'segoe UI', roboto, oxygen, ubuntu, cantarell, 'fira sans', 'droid sans', 'Helvetica Neue', Arial, sans-serif;
@@ -32,7 +110,7 @@ body{
 
 .register p{
     font-size: large;
-    font-weight: 200;
+    font-weight: 200em;
 }
 
 .register form {
@@ -90,43 +168,7 @@ body{
     margin: 2px;
 }
 
-/* style for home page */
-.navtop {
-	background-color: #2f3947;
-	height: 60px;
-	width: 100%;
-	border: 0;
-}
-.navtop div {
-	display: flex;
-	margin: 0 auto;
-	width: 1000px;
-	height: 100%;
-}
-.navtop div h1, .navtop div a {
-	display: inline-flex;
-	align-items: center;
-}
-.navtop div h1 {
-	flex: 1;
-	font-size: 24px;
-	padding: 0;
-	margin: 0;
-	color: #eaebed;
-	font-weight: normal;
-}
-.navtop div a {
-	padding: 0 20px;
-	text-decoration: none;
-	color: #c1c4c8;
-	font-weight: bold;
-}
-.navtop div a i {
-	padding: 2px 8px 0 0;
-}
-.navtop div a:hover {
-	color: #eaebed;
-}
+
 body.loggedin {
 	background-color: #f3f4f7;
 }
